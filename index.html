@@ -1,1 +1,64 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>منصتي</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col">
+  <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur">
+    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-2 font-bold text-xl text-indigo-400">
+        <i data-lucide="sparkles" class="w-6 h-6"></i>
+        <span>منصتي</span>
+      </div>
+      <nav class="flex items-center gap-4 text-sm text-slate-300">
+        <a href="#features" class="hover:text-white">المميزات</a>
+        <a href="#start" class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-medium">ابدأ الآن</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-5xl mx-auto px-4 py-16 text-center flex flex-col items-center justify-center">
+    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-500/10 text-indigo-300 text-xs mb-6 border border-indigo-500/20">
+      <i data-lucide="globe" class="w-3.5 h-3.5"></i>
+      منشور عبر GitHub Pages
+    </span>
+    <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight mb-4">
+      أهلاً بك في <span class="text-indigo-400">منصتي</span>
+    </h1>
+    <p class="text-slate-400 max-w-xl text-base sm:text-lg leading-relaxed mb-8">
+      صفحة البداية جاهزة ومفعلة على الإنترنت. يمكنك تعديل هذا الملف في أي وقت لإضافة الدروس أو الأقسام أو الروابط الخاصة بك.
+    </p>
+
+    <div id="features" class="grid grid-cols-1 sm:grid-cols-3 gap-4 w-full text-right mt-4">
+      <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800">
+        <i data-lucide="zap" class="w-6 h-6 text-amber-400 mb-3"></i>
+        <h2 class="font-bold text-base mb-1">سريع وخفيف</h2>
+        <p class="text-sm text-slate-400">يعمل مباشرة على المتصفح بدون إعدادات معقدة.</p>
+      </div>
+      <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800">
+        <i data-lucide="smartphone" class="w-6 h-6 text-emerald-400 mb-3"></i>
+        <h2 class="font-bold text-base mb-1">متجاوب مع الموبايل</h2>
+        <p class="text-sm text-slate-400">مصمم ليظهر بشكل مرتب على الهاتف والكمبيوتر.</p>
+      </div>
+      <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800">
+        <i data-lucide="layers" class="w-6 h-6 text-indigo-400 mb-3"></i>
+        <h2 class="font-bold text-base mb-1">سهل التطوير</h2>
+        <p class="text-sm text-slate-400">جاهز لاستقبال محتواك وأقسامك الجديدة بسهولة.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer id="start" class="border-t border-slate-800 py-6 text-center text-xs text-slate-500">
+    منصتي — تم النشر بنجاح
+  </footer>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
